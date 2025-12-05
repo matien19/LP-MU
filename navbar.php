@@ -63,9 +63,14 @@
                          <a href="surat.php">Surat Menyurat</a>
                      </li>
                      <li class="current-menu-item">
+                         <a href="notulensi.php">Notulensi</a>
+                     </li>
+                     <li class="current-menu-item">
                          <a href="tutorial.php">Tutorial</a>
                      </li>
-
+                     <li class="current-menu-item">
+                         <a href="informasi.php">Informasi</a>
+                     </li>
                      <li class="current-menu-item">
                          <a href="galeri.php">Galeri</a>
                      </li>

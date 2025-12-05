@@ -1367,7 +1367,7 @@ ul {
 }
 
 .bg-black {
-  background: #0c3b21 !important;
+  background: linear-gradient(90deg, #1d7845 0%, #147339 40%, #0b9a4b 75%, #0091b2 100%) !important;
 }
 
 .bg-sky {
